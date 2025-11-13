@@ -1,0 +1,151 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2e1a06; /* cocoa brown */
+  color: white;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+
+
+  
+  position: fixed;        /* Keeps navbar fixed at top */
+  top: 0;                 /* Stays at the top */
+  left: 0;
+  width: 100%;            /* Full width */
+  z-index: 1000;     
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #f4b400;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== ABOUT PAGE CONTENT SECTION ===== */
+.content-section {
+  background-color: #fff;
+  padding: 80px 20px;
+  color: #333;
+}
+
+.content-section .container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+  line-height: 1.8;
+}
+
+.content-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #4b2c20; /* cocoa brown tone */
+  text-align: center;
+  position: relative;
+}
+
+.content-section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #d6a34c; /* gold accent */
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.content-section h3 {
+  font-size: 1.5rem;
+  margin-top: 40px;
+  margin-bottom: 10px;
+  color: #6b4226; /* medium cocoa tone */
+}
+
+.content-section p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .content-section {
+    padding: 60px 15px;
+  }
+
+  .content-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .content-section h3 {
+    font-size: 1.3rem;
+  }
+
+  .content-section p {
+    font-size: 0.95rem;
+  }
+}
+
+
+
+
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #2e1a06;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 0;
+}

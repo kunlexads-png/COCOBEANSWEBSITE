@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exports | CocoaExport Ltd</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <style>
+     
+/* ===== HERO SECTION ===== */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+/* ===== SLIDESHOW CONTAINER ===== */
+.slideshow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  animation: fadeSlideshow 15s infinite;
+}
+
+/* ===== SLIDE ANIMATION ===== */
+.slide:nth-child(1) {
+  animation-delay: 0s;
+}
+.slide:nth-child(2) {
+  animation-delay: 5s;
+}
+.slide:nth-child(3) {
+  animation-delay: 10s;
+}
+
+@keyframes fadeSlideshow {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  30% { opacity: 1; }
+  40% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ===== OVERLAY ===== */
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(46, 26, 6, 0.6);
+  z-index: 1;
+}
+
+/* ===== HERO CONTENT ===== */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #f4b400;
+  color: #2e1a06;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #d99a00;
+}
+
+
+    /* ===== EXPORT CARDS ===== */
+    .export-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin: 15px 0 10px;
+      color: #4b2c20;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #555;
+      padding: 0 15px 20px;
+    }
+
+    /* ===== SECTION STYLING ===== */
+    .content-section {
+      padding: 80px 20px;
+      background: #fff;
+    }
+
+    .content-section h2 {
+      text-align: center;
+      color: #4b2c20;
+      font-size: 2rem;
+      position: relative;
+      margin-bottom: 30px;
+    }
+
+    .content-section h2::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: #d6a34c;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== Navbar ===== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="./images/logo4.png" alt="Company Logo">
+      <h1>CocoaExport Ltd</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="export.html" class="active">Exports</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+  <section class="hero">
+    <div class="slideshow">
+      <div class="slide fade" style="background-image: url('./images/cocoa-farm1.jpg');"></div>
+      <div class="slide fade" style="background-image: url('./images/cocoa-farm2.jpg');"></div>
+      <div class="slide fade" style="background-image: url('./images/cocoa-farm3.jpg');"></div>
+    </div>
+
+    <div class="hero-content">
+       <h2>Our Cocoa Exports</h2>
+      <p>Supplying premium-grade cocoa beans to chocolate manufacturers around the world.</p>
+      <a href="export.html" class="btn">Explore Our Exports</a>
+    </div>
+  </section>
+
+  <!-- ===== Export Product Cards ===== -->
+  <section class="content-section">
+    <div class="container">
+      <h2>Our Product Categories</h2>
+
+      <div class="export-cards">
+        <!-- 20 Cocoa Product Cards -->
+        <div class="card">
+          <img src="./images/cocoa1.jpg" alt="Raw Cocoa Beans">
+          <h3>Raw Cocoa Beans</h3>
+          <p>Harvested directly from farms, sun-dried for quality flavor.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa2.jpg" alt="Fermented Cocoa">
+          <h3>Fermented Cocoa</h3>
+          <p>Processed for deep chocolate aroma and international standards.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa3.jpg" alt="Cocoa Powder">
+          <h3>Cocoa Powder</h3>
+          <p>100% pure and rich cocoa powder, perfect for bakeries and industries.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa4.jpg" alt="Cocoa Butter">
+          <h3>Cocoa Butter</h3>
+          <p>High-quality butter ideal for chocolate and cosmetic use.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa5.jpg" alt="Organic Cocoa">
+          <h3>Organic Cocoa</h3>
+          <p>Certified organic cocoa for premium export markets.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa6.jpg" alt="Cocoa Nibs">
+          <h3>Cocoa Nibs</h3>
+          <p>Crushed cocoa beans rich in antioxidants and flavor.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa7.jpg" alt="Cocoa Liquor">
+          <h3>Cocoa Liquor</h3>
+          <p>Finely ground roasted beans used in chocolate making.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa8.jpg" alt="Cocoa Paste">
+          <h3>Cocoa Paste</h3>
+          <p>Perfectly milled cocoa paste ready for processing.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa9.jpg" alt="Dried Cocoa Pods">
+          <h3>Dried Cocoa Pods</h3>
+          <p>Sun-dried pods with rich flavor and aroma preservation.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa10.jpg" alt="Roasted Cocoa">
+          <h3>Roasted Cocoa</h3>
+          <p>Expertly roasted for balanced taste and strong aroma.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa11.jpg" alt="Premium Beans">
+          <h3>Premium Cocoa Beans</h3>
+          <p>Hand-picked beans with exceptional texture and aroma.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa12.jpg" alt="Cocoa Grade A">
+          <h3>Grade A Cocoa</h3>
+          <p>Top-tier beans graded for international export.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa13.jpg" alt="Bulk Cocoa">
+          <h3>Bulk Cocoa</h3>
+          <p>Large quantity shipments for global manufacturers.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa14.jpg" alt="Refined Cocoa Butter">
+          <h3>Refined Cocoa Butter</h3>
+          <p>Filtered and purified butter for food and cosmetic use.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa15.jpg" alt="Dark Cocoa Powder">
+          <h3>Dark Cocoa Powder</h3>
+          <p>Rich, dark cocoa powder for professional baking.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa16.jpg" alt="Cocoa Crumbs">
+          <h3>Cocoa Crumbs</h3>
+          <p>Perfect ingredient for snacks and dessert recipes.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa17.jpg" alt="Cocoa Extract">
+          <h3>Cocoa Extract</h3>
+          <p>Highly concentrated extract for food and beverage production.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa18.jpg" alt="Fine Ground Cocoa">
+          <h3>Fine Ground Cocoa</h3>
+          <p>Silky-smooth powder with strong aroma and fine texture.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa19.jpg" alt="Cocoa Mix">
+          <h3>Cocoa Mix</h3>
+          <p>Ready-to-use cocoa blend for drinks and desserts.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/cocoa20.jpg" alt="Cocoa Shells">
+          <h3>Cocoa Shells</h3>
+          <p>Eco-friendly byproduct used for organic fertilizers and crafts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>&copy; 2025 CocoaExport Ltd. All Rights Reserved.</p>
+  </footer>
+
+  <!-- ===== JavaScript for Hero Animation ===== -->
+  <script>
+    const slides = document.querySelectorAll('.hero-slideshow img');
+    let current = 0;
+
+    function changeSlide() {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }
+
+    setInterval(changeSlide, 4000); // 4-second interval
+  </script>
+</body>
+</html>
